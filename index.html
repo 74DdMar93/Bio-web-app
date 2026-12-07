@@ -1,35 +1,147 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DDE Marinus</title>
-<link rel="stylesheet" href="style.css">
-<script src="https://unpkg.com/feather-icons"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dylan Marinus | Reporting Specialist & Data Analyst</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%);
+      color: #f8fafc;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 24px 16px;
+    }
+    .container {
+      width: 100%;
+      max-width: 540px;
+      background: rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 16px;
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+    }
+    .initials {
+      width: 76px;
+      height: 76px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      background: #2563eb;
+      color: #ffffff;
+      font-size: 26px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      letter-spacing: 1px;
+      border: 2px solid rgba(255, 255, 255, 0.25);
+    }
+    h1 { font-size: 26px; font-weight: 700; margin-bottom: 6px; }
+    .role {
+      font-size: 14px;
+      font-weight: 600;
+      color: #93c5fd;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 14px;
+    }
+    .bio {
+      font-size: 14.5px;
+      line-height: 1.6;
+      color: #cbd5e1;
+      margin-bottom: 24px;
+    }
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 28px;
+    }
+    .skill-tag {
+      background: rgba(147, 197, 253, 0.14);
+      color: #bfdbfe;
+      font-size: 12px;
+      font-weight: 500;
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(147, 197, 253, 0.25);
+    }
+    .links { display: flex; flex-direction: column; gap: 12px; }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 14px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 600;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .btn-primary {
+      background: #ffffff;
+      color: #0f172a;
+    }
+    .btn-primary:hover { background: #e2e8f0; transform: translateY(-2px); }
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .btn-secondary:hover { background: rgba(255, 255, 255, 0.18); transform: translateY(-2px); }
+    .footer {
+      margin-top: 24px;
+      font-size: 12px;
+      color: #94a3b8;
+    }
+  </style>
 </head>
 <body>
-  <img class="profile-img" src="https://googleusercontent.com" alt="Dylan Marinus">
-  
-  <h1>Dylan Marinus</h1>
-    
-  <p class="bio">
-    <strong>Senior Reporting Specialist & Data Analyst</strong><br>
-    Leveraging 7+ years of experience in South African Financial Services (Sanlam) managing daily sales pipelines, leads management, and operational reporting. Google Certified Data Analyst specializing in SQL, Tableau, and automated data pipelines.
-  </p>
-  
-  <div class="social-icons">
-    <a href="https://github.com" target="_blank"><i data-feather="github"></i></a>
-    <a href="https://linkedin.com" target="_blank"><i data-feather="linkedin"></i></a>
-  </div>
-    
-  <!-- Action Buttons -->
-  <a class="btn" href="https://tableau.com" target="_blank">📊 View Tableau Portfolio</a>
-  <a class="btn" href="mailto:dylanmarinus@gmail.com" target="_blank">📩 Email Me</a>
-  <a class="btn" href="https://wa.me" target="_blank">💬 WhatsApp Me</a>
+  <div class="container">
+    <div class="initials">DM</div>
+    <h1>Dylan Marinus</h1>
+    <div class="role">Reporting Specialist &amp; Data Analyst</div>
+    <p class="bio">
+      9+ years in South African financial services &amp; insurtech (Sanlam). Google Certified Data Analyst turning raw operational and financial data into automated pipelines and executive dashboards.
+    </p>
 
-  <script>
-    feather.replace();
-  </script>
+    <div class="skills">
+      <span class="skill-tag">SQL</span>
+      <span class="skill-tag">Power BI</span>
+      <span class="skill-tag">Python</span>
+      <span class="skill-tag">Tableau</span>
+      <span class="skill-tag">Excel</span>
+      <span class="skill-tag">ETL &amp; Reconciliation</span>
+    </div>
+
+    <div class="links">
+      <a class="btn btn-primary" href="https://github.com" target="_blank">
+        📊 Power BI &amp; Python Reconciliation Project
+      </a>
+      <a class="btn btn-secondary" href="https://tableau.com" target="_blank">
+        📈 View Tableau Portfolio
+      </a>
+      <a class="btn btn-secondary" href="https://github.com" target="_blank">
+        💻 GitHub Profile
+      </a>
+      <a class="btn btn-secondary" href="https://linkedin.com" target="_blank">
+        🔗 LinkedIn Profile
+      </a>
+      <a class="btn btn-secondary" href="mailto:dylanmarinus@gmail.com">
+        ✉️ Email Me
+      </a>
+      <a class="btn btn-secondary" href="https://wa.me" target="_blank">
+        💬 WhatsApp Me
+      </a>
+    </div>
+
+    <div class="footer">Cape Town, South Africa</div>
+  </div>
 </body>
 </html>
